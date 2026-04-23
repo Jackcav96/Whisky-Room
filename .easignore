@@ -1,0 +1,8 @@
+node_modules
+.git
+.expo
+*.apk
+*.aab
+*.zip
+*.mp4
+*.mov

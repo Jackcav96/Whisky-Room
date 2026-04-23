@@ -1,0 +1,22 @@
+{
+  "defaultBarArea": "Unassigned",
+  "nameStrategy": "expression",
+  "headerAliases": {
+    "Distillery": "distillery_name",
+    "Expression": "name",
+    "Percent": "abv",
+    "Total": "stock_on_hand",
+    "Sale Price": "till_price",
+    "Cost": "wholesale_price",
+    "Reference": "history_summary",
+    "Bottle size": "barrel_info",
+    "IB/OB": "production_notes",
+    "Online resale price 04.26": "ignore"
+  },
+  "notes": {
+    "Bottle size": "Stored as labeled text inside barrel_info.",
+    "IB/OB": "Stored as labeled text inside production_notes.",
+    "PriceRanges": "Importer uses the first numeric value and records a warning.",
+    "UnmappedColumns": "Ignored safely with warnings."
+  }
+}

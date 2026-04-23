@@ -1,0 +1,34 @@
+{
+  "sourceRow": {
+    "Distillery": "Springbank",
+    "IB/OB": "OB",
+    "Percent": "46%",
+    "Bottle size": "700ml",
+    "Expression": "10 Year Old",
+    "Total": "3",
+    "Sale Price": "$149.00",
+    "Online resale price 04.26": "$210-$260",
+    "Cost": "$102.50",
+    "Reference": "Core range bottle from partner sheet"
+  },
+  "transformedRow": {
+    "name": "10 Year Old",
+    "country": "",
+    "region": "",
+    "distillery_name": "Springbank",
+    "barrel_info": "Bottle size: 700ml",
+    "abv": 46,
+    "peated": "",
+    "history_summary": "Core range bottle from partner sheet",
+    "tasting_notes": "",
+    "production_notes": "IB/OB: OB",
+    "interesting_facts": "",
+    "lookup_confidence": "",
+    "lookup_sources_json": "",
+    "stock_on_hand": 3,
+    "bar_area_name": "Unassigned",
+    "till_price": 149,
+    "wholesale_price": 102.5,
+    "image_uri": ""
+  }
+}

@@ -1,27 +1,30 @@
 {
   "expo": {
-    "name": "Whisky Catalog",
+    "name": "Whisky Room",
     "slug": "whisky-catalog-app",
-    "version": "1.0.0",
+    "version": "1.1.3",
+    "runtimeVersion": "1.1.3",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
-    "newArchEnabled": false,
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
     "ios": {
+      "buildNumber": "2",
       "supportsTablet": true,
       "infoPlist": {
         "NSCameraUsageDescription": "Photograph bottle labels to prefill whisky catalog details.",
         "NSPhotoLibraryUsageDescription": "Choose bottle photos to attach them to whisky catalog entries."
-      }
+      },
+      "bundleIdentifier": "com.anonymous.whiskycatalogapp"
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
+        "foregroundImage": "./assets/icon.png",
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true,
@@ -30,13 +33,19 @@
         "CAMERA",
         "READ_MEDIA_IMAGES"
       ],
-      "package": "com.anonymous.whiskycatalogapp"
+      "package": "com.anonymous.whiskycatalogapp",
+      "versionCode": 2
     },
     "web": {
       "favicon": "./assets/favicon.png"
     },
     "plugins": [
       "expo-sqlite"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "e50e73b2-c774-445c-889c-01b9e212dcb3"
+      }
+    }
   }
 }

@@ -1,0 +1,929 @@
+Error: Cannot find module 'expo-dev-client/package.json'
+Require stack:
+- /data/data/com.termux/files/home/whisky-catalog-app/noop.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1456:15)
+    at resolveFileName (/data/data/com.termux/files/usr/lib/node_modules/eas-cli/node_modules/resolve-from/index.js:29:39)
+    at resolveFrom (/data/data/com.termux/files/usr/lib/node_modules/eas-cli/node_modules/resolve-from/index.js:43:9)
+    at module.exports (/data/data/com.termux/files/usr/lib/node_modules/eas-cli/node_modules/resolve-from/index.js:46:47)
+    at isExpoDevClientInstalled (/data/data/com.termux/files/usr/lib/node_modules/eas-cli/build/build/utils/devClient.js:77:36)
+    at ensureExpoDevClientInstalledForDevClientBuildsAsync (/data/data/com.termux/files/usr/lib/node_modules/eas-cli/build/build/utils/devClient.js:18:9)
+    at runBuildAndSubmitAsync (/data/data/com.termux/files/usr/lib/node_modules/eas-cli/build/build/runBuildAndSubmit.js:85:79)
+    at async Build.runAsync (/data/data/com.termux/files/usr/lib/node_modules/eas-cli/build/commands/build/index.js:125:35)
+    at async Build.run (/data/data/com.termux/files/usr/lib/node_modules/eas-cli/build/commandUtils/EasCommand.js:176:16)
+    at async Build._run (/data/data/com.termux/files/usr/lib/node_modules/eas-cli/node_modules/@oclif/core/lib/command.js:182:22) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [ '/data/data/com.termux/files/home/whisky-catalog-app/noop.js' ]
+}
+Resolved "preview" environment for the build. Learn more: https://docs.expo.dev/eas/environment-variables/#setting-the-environment-for-your-builds
+No environment variables with visibility "Plain text" and "Sensitive" found for the "preview" environment on EAS.
+
+initializing ignore mapping with .easignore { ignoreMapping: [ [ '', [Ignore] ], [ '', [Ignore] ] ] }
+initializing ignore mapping with .easignore { ignoreMapping: [ [ '', [Ignore] ], [ '', [Ignore] ] ] }
+initializing ignore mapping with .easignore { ignoreMapping: [ [ '', [Ignore] ], [ '', [Ignore] ] ] }
+Specified value for "android.package" in app.json is ignored because an android directory was detected in the project.
+EAS Build will use the value found in the native code.
+
+
+initializing ignore mapping with .easignore { ignoreMapping: [ [ '', [Ignore] ], [ '', [Ignore] ] ] }
+✔ Using remote Android credentials (Expo server)
+✔ Using Keystore from configuration: Build Credentials _VlDPiGTGj (default)
+initializing ignore mapping with .easignore { ignoreMapping: [ [ '', [Ignore] ], [ '', [Ignore] ] ] }
+
+Compressing project files and uploading to EAS Build. Learn more: https://expo.fyi/eas-build-archive
+- Compressing project files
+.easignore exists, deleting files that should be ignored {
+  sourceEasignorePath: '/data/data/com.termux/files/home/whisky-catalog-app/.easignore'
+}
+cachedFilesWeShouldHaveIgnored { cachedFilesWeShouldHaveIgnored: [] }
+initializing ignore mapping with .easignore { ignoreMapping: [ [ '', [Ignore] ], [ '', [Ignore] ] ] }
+deleted .git {
+  destinationPath: '/data/data/com.termux/files/usr/tmp/home/eas-cli-nodejs/168fc4a0-21e9-4933-810f-3b653a3077b9-shallow-clone'
+}
+making shallow copy { requireCommit: false }
+makeShallowCopyAsync {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  dst: '/data/data/com.termux/files/usr/tmp/home/eas-cli-nodejs/168fc4a0-21e9-4933-810f-3b653a3077b9-shallow-clone'
+}
+initializing ignore mapping with .easignore { ignoreMapping: [ [ '', [Ignore] ], [ '', [Ignore] ] ] }
+makeShallowCopyAsync ignoreMapping { ignoreMapping: [ [ '', [Ignore] ], [ '', [Ignore] ] ] }
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/.gitignore',
+  relativePath: '.gitignore'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/app.json',
+  relativePath: 'app.json'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/package.json',
+  relativePath: 'package.json'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/tsconfig.json',
+  relativePath: 'tsconfig.json'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/assets',
+  relativePath: 'assets'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/assets/adaptive-icon.png',
+  relativePath: 'assets/adaptive-icon.png'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/assets/favicon.png',
+  relativePath: 'assets/favicon.png'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/assets/icon.png',
+  relativePath: 'assets/icon.png'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/assets/splash-icon.png',
+  relativePath: 'assets/splash-icon.png'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/assets/logo.png',
+  relativePath: 'assets/logo.png'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/index.ts',
+  relativePath: 'index.ts'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/App.tsx',
+  relativePath: 'App.tsx'
+}
+skipping {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/node_modules',
+  relativePath: 'node_modules'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/package-lock.json',
+  relativePath: 'package-lock.json'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/dist',
+  relativePath: 'dist'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/dist/assets',
+  relativePath: 'dist/assets'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/dist/assets/069d99eb1fa6712c0b9034a58c6b57dd',
+  relativePath: 'dist/assets/069d99eb1fa6712c0b9034a58c6b57dd'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/dist/assets/0a328cd9c1afd0afe8e3b1ec5165b1b4',
+  relativePath: 'dist/assets/0a328cd9c1afd0afe8e3b1ec5165b1b4'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/dist/assets/1190ab078c57159f4245a328118fcd9a',
+  relativePath: 'dist/assets/1190ab078c57159f4245a328118fcd9a'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/dist/assets/35ba0eaec5a4f5ed12ca16fabeae451d',
+  relativePath: 'dist/assets/35ba0eaec5a4f5ed12ca16fabeae451d'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/dist/assets/3cd68ccdb8938e3711da2e8831b85493',
+  relativePath: 'dist/assets/3cd68ccdb8938e3711da2e8831b85493'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/dist/assets/4403c6117ec30c859bc95d70ce4a71d3',
+  relativePath: 'dist/assets/4403c6117ec30c859bc95d70ce4a71d3'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/dist/assets/665d9d6a3227c85fcb50f3f86ccad80c',
+  relativePath: 'dist/assets/665d9d6a3227c85fcb50f3f86ccad80c'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/dist/assets/61ca7e64b7d605716c57706cef640b9a',
+  relativePath: 'dist/assets/61ca7e64b7d605716c57706cef640b9a'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/dist/assets/778ffc9fe8773a878e9c30a6304784de',
+  relativePath: 'dist/assets/778ffc9fe8773a878e9c30a6304784de'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/dist/assets/78c625386b4d0690b421eb0fc78f7b9c',
+  relativePath: 'dist/assets/78c625386b4d0690b421eb0fc78f7b9c'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/dist/assets/0747a1317bbe9c6fc340b889ef8ab3ae',
+  relativePath: 'dist/assets/0747a1317bbe9c6fc340b889ef8ab3ae'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/dist/assets/aff2c65b39a296d4f7e96d0f58169170',
+  relativePath: 'dist/assets/aff2c65b39a296d4f7e96d0f58169170'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/dist/assets/286d67d3f74808a60a78d3ebf1a5fb57',
+  relativePath: 'dist/assets/286d67d3f74808a60a78d3ebf1a5fb57'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/dist/assets/c3273c9e5321f20d1e42c2efae2578c4',
+  relativePath: 'dist/assets/c3273c9e5321f20d1e42c2efae2578c4'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/dist/assets/c79c3606a1cf168006ad3979763c7e0c',
+  relativePath: 'dist/assets/c79c3606a1cf168006ad3979763c7e0c'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/dist/assets/d84e297c3b3e49a614248143d53e40ca',
+  relativePath: 'dist/assets/d84e297c3b3e49a614248143d53e40ca'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/dist/assets/d8e7601e3df962f83c62371ac14964d8',
+  relativePath: 'dist/assets/d8e7601e3df962f83c62371ac14964d8'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/dist/assets/ddf6610eb512edae2ba722a7212c3ecc',
+  relativePath: 'dist/assets/ddf6610eb512edae2ba722a7212c3ecc'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/dist/assets/02bc1fa7c0313217bde2d65ccbff40c9',
+  relativePath: 'dist/assets/02bc1fa7c0313217bde2d65ccbff40c9'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/dist/assets/a5e0abbdbd82bc804c2eb86eff046d52',
+  relativePath: 'dist/assets/a5e0abbdbd82bc804c2eb86eff046d52'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/dist/assets/ae74bb20586a731af545e6b00fe14a09',
+  relativePath: 'dist/assets/ae74bb20586a731af545e6b00fe14a09'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/dist/metadata.json',
+  relativePath: 'dist/metadata.json'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/dist/_expo',
+  relativePath: 'dist/_expo'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/dist/_expo/static',
+  relativePath: 'dist/_expo/static'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/dist/_expo/static/js',
+  relativePath: 'dist/_expo/static/js'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/dist/_expo/static/js/android',
+  relativePath: 'dist/_expo/static/js/android'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/dist/_expo/static/js/android/index-f72d2bada392d99c4aa08b149ebfb230.js',
+  relativePath: 'dist/_expo/static/js/android/index-f72d2bada392d99c4aa08b149ebfb230.js'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/README.md',
+  relativePath: 'README.md'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android',
+  relativePath: 'android'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/.gitignore',
+  relativePath: 'android/.gitignore'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/gradlew',
+  relativePath: 'android/gradlew'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/gradlew.bat',
+  relativePath: 'android/gradlew.bat'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app',
+  relativePath: 'android/app'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/build.gradle',
+  relativePath: 'android/app/build.gradle'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/debug.keystore',
+  relativePath: 'android/app/debug.keystore'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src',
+  relativePath: 'android/app/src'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main',
+  relativePath: 'android/app/src/main'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/java',
+  relativePath: 'android/app/src/main/java'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/java/com',
+  relativePath: 'android/app/src/main/java/com'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/java/com/anonymous',
+  relativePath: 'android/app/src/main/java/com/anonymous'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/java/com/anonymous/whiskycatalogapp',
+  relativePath: 'android/app/src/main/java/com/anonymous/whiskycatalogapp'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/java/com/anonymous/whiskycatalogapp/MainApplication.kt',
+  relativePath: 'android/app/src/main/java/com/anonymous/whiskycatalogapp/MainApplication.kt'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/java/com/anonymous/whiskycatalogapp/MainActivity.kt',
+  relativePath: 'android/app/src/main/java/com/anonymous/whiskycatalogapp/MainActivity.kt'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res',
+  relativePath: 'android/app/src/main/res'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/drawable-hdpi',
+  relativePath: 'android/app/src/main/res/drawable-hdpi'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/drawable-hdpi/splashscreen_logo.png',
+  relativePath: 'android/app/src/main/res/drawable-hdpi/splashscreen_logo.png'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/drawable-mdpi',
+  relativePath: 'android/app/src/main/res/drawable-mdpi'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/drawable-mdpi/splashscreen_logo.png',
+  relativePath: 'android/app/src/main/res/drawable-mdpi/splashscreen_logo.png'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/drawable-xhdpi',
+  relativePath: 'android/app/src/main/res/drawable-xhdpi'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/drawable-xhdpi/splashscreen_logo.png',
+  relativePath: 'android/app/src/main/res/drawable-xhdpi/splashscreen_logo.png'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/drawable-xxhdpi',
+  relativePath: 'android/app/src/main/res/drawable-xxhdpi'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/drawable-xxhdpi/splashscreen_logo.png',
+  relativePath: 'android/app/src/main/res/drawable-xxhdpi/splashscreen_logo.png'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/drawable-xxxhdpi',
+  relativePath: 'android/app/src/main/res/drawable-xxxhdpi'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/drawable-xxxhdpi/splashscreen_logo.png',
+  relativePath: 'android/app/src/main/res/drawable-xxxhdpi/splashscreen_logo.png'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/mipmap-hdpi',
+  relativePath: 'android/app/src/main/res/mipmap-hdpi'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/mipmap-hdpi/ic_launcher_round.webp',
+  relativePath: 'android/app/src/main/res/mipmap-hdpi/ic_launcher_round.webp'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/mipmap-hdpi/ic_launcher.webp',
+  relativePath: 'android/app/src/main/res/mipmap-hdpi/ic_launcher.webp'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/mipmap-hdpi/ic_launcher_foreground.webp',
+  relativePath: 'android/app/src/main/res/mipmap-hdpi/ic_launcher_foreground.webp'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/mipmap-mdpi',
+  relativePath: 'android/app/src/main/res/mipmap-mdpi'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/mipmap-mdpi/ic_launcher_round.webp',
+  relativePath: 'android/app/src/main/res/mipmap-mdpi/ic_launcher_round.webp'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/mipmap-mdpi/ic_launcher.webp',
+  relativePath: 'android/app/src/main/res/mipmap-mdpi/ic_launcher.webp'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/mipmap-mdpi/ic_launcher_foreground.webp',
+  relativePath: 'android/app/src/main/res/mipmap-mdpi/ic_launcher_foreground.webp'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/mipmap-xhdpi',
+  relativePath: 'android/app/src/main/res/mipmap-xhdpi'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/mipmap-xhdpi/ic_launcher_round.webp',
+  relativePath: 'android/app/src/main/res/mipmap-xhdpi/ic_launcher_round.webp'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/mipmap-xhdpi/ic_launcher.webp',
+  relativePath: 'android/app/src/main/res/mipmap-xhdpi/ic_launcher.webp'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/mipmap-xhdpi/ic_launcher_foreground.webp',
+  relativePath: 'android/app/src/main/res/mipmap-xhdpi/ic_launcher_foreground.webp'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/mipmap-xxhdpi',
+  relativePath: 'android/app/src/main/res/mipmap-xxhdpi'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.webp',
+  relativePath: 'android/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.webp'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.webp',
+  relativePath: 'android/app/src/main/res/mipmap-xxhdpi/ic_launcher.webp'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/mipmap-xxhdpi/ic_launcher_foreground.webp',
+  relativePath: 'android/app/src/main/res/mipmap-xxhdpi/ic_launcher_foreground.webp'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/mipmap-xxxhdpi',
+  relativePath: 'android/app/src/main/res/mipmap-xxxhdpi'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp',
+  relativePath: 'android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp',
+  relativePath: 'android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.webp',
+  relativePath: 'android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.webp'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/values',
+  relativePath: 'android/app/src/main/res/values'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/values/colors.xml',
+  relativePath: 'android/app/src/main/res/values/colors.xml'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/values/strings.xml',
+  relativePath: 'android/app/src/main/res/values/strings.xml'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/values/styles.xml',
+  relativePath: 'android/app/src/main/res/values/styles.xml'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/drawable',
+  relativePath: 'android/app/src/main/res/drawable'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/drawable/ic_launcher_background.xml',
+  relativePath: 'android/app/src/main/res/drawable/ic_launcher_background.xml'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/drawable/rn_edit_text_material.xml',
+  relativePath: 'android/app/src/main/res/drawable/rn_edit_text_material.xml'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/mipmap-anydpi-v26',
+  relativePath: 'android/app/src/main/res/mipmap-anydpi-v26'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml',
+  relativePath: 'android/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml',
+  relativePath: 'android/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/values-night',
+  relativePath: 'android/app/src/main/res/values-night'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/res/values-night/colors.xml',
+  relativePath: 'android/app/src/main/res/values-night/colors.xml'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/main/AndroidManifest.xml',
+  relativePath: 'android/app/src/main/AndroidManifest.xml'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/debug',
+  relativePath: 'android/app/src/debug'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/debug/AndroidManifest.xml',
+  relativePath: 'android/app/src/debug/AndroidManifest.xml'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/debugOptimized',
+  relativePath: 'android/app/src/debugOptimized'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/src/debugOptimized/AndroidManifest.xml',
+  relativePath: 'android/app/src/debugOptimized/AndroidManifest.xml'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/app/proguard-rules.pro',
+  relativePath: 'android/app/proguard-rules.pro'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/build.gradle',
+  relativePath: 'android/build.gradle'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/settings.gradle',
+  relativePath: 'android/settings.gradle'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/gradle',
+  relativePath: 'android/gradle'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/gradle/wrapper',
+  relativePath: 'android/gradle/wrapper'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/gradle/wrapper/gradle-wrapper.jar',
+  relativePath: 'android/gradle/wrapper/gradle-wrapper.jar'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/gradle/wrapper/gradle-wrapper.properties',
+  relativePath: 'android/gradle/wrapper/gradle-wrapper.properties'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/android/gradle.properties',
+  relativePath: 'android/gradle.properties'
+}
+skipping {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/.expo',
+  relativePath: '.expo'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/eas.json',
+  relativePath: 'eas.json'
+}
+skipping {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/.git',
+  relativePath: '.git'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/src',
+  relativePath: 'src'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/src/types.ts',
+  relativePath: 'src/types.ts'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/src/spreadsheet.ts',
+  relativePath: 'src/spreadsheet.ts'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/src/screens.tsx',
+  relativePath: 'src/screens.tsx'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/src/AppRoot.tsx',
+  relativePath: 'src/AppRoot.tsx'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/src/components',
+  relativePath: 'src/components'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/src/components/HeaderLogo.tsx',
+  relativePath: 'src/components/HeaderLogo.tsx'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/src/importNormalization.ts',
+  relativePath: 'src/importNormalization.ts'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/src/bottleEnrichment.ts',
+  relativePath: 'src/bottleEnrichment.ts'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/babel.config.js',
+  relativePath: 'babel.config.js'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/ios',
+  relativePath: 'ios'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/ios/.gitignore',
+  relativePath: 'ios/.gitignore'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/ios/Podfile',
+  relativePath: 'ios/Podfile'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/ios/.xcode.env',
+  relativePath: 'ios/.xcode.env'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/ios/WhiskyCatalog',
+  relativePath: 'ios/WhiskyCatalog'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/ios/WhiskyCatalog/WhiskyCatalog-Bridging-Header.h',
+  relativePath: 'ios/WhiskyCatalog/WhiskyCatalog-Bridging-Header.h'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/ios/WhiskyCatalog/Images.xcassets',
+  relativePath: 'ios/WhiskyCatalog/Images.xcassets'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/ios/WhiskyCatalog/Images.xcassets/AppIcon.appiconset',
+  relativePath: 'ios/WhiskyCatalog/Images.xcassets/AppIcon.appiconset'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/ios/WhiskyCatalog/Images.xcassets/AppIcon.appiconset/Contents.json',
+  relativePath: 'ios/WhiskyCatalog/Images.xcassets/AppIcon.appiconset/Contents.json'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/ios/WhiskyCatalog/Images.xcassets/AppIcon.appiconset/App-Icon-1024x1024@1x.png',
+  relativePath: 'ios/WhiskyCatalog/Images.xcassets/AppIcon.appiconset/App-Icon-1024x1024@1x.png'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/ios/WhiskyCatalog/Images.xcassets/Contents.json',
+  relativePath: 'ios/WhiskyCatalog/Images.xcassets/Contents.json'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/ios/WhiskyCatalog/Images.xcassets/SplashScreenLegacy.imageset',
+  relativePath: 'ios/WhiskyCatalog/Images.xcassets/SplashScreenLegacy.imageset'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/ios/WhiskyCatalog/Images.xcassets/SplashScreenLegacy.imageset/Contents.json',
+  relativePath: 'ios/WhiskyCatalog/Images.xcassets/SplashScreenLegacy.imageset/Contents.json'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/ios/WhiskyCatalog/Images.xcassets/SplashScreenLegacy.imageset/image.png',
+  relativePath: 'ios/WhiskyCatalog/Images.xcassets/SplashScreenLegacy.imageset/image.png'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/ios/WhiskyCatalog/Images.xcassets/SplashScreenLegacy.imageset/image@3x.png',
+  relativePath: 'ios/WhiskyCatalog/Images.xcassets/SplashScreenLegacy.imageset/image@3x.png'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/ios/WhiskyCatalog/Images.xcassets/SplashScreenLegacy.imageset/image@2x.png',
+  relativePath: 'ios/WhiskyCatalog/Images.xcassets/SplashScreenLegacy.imageset/image@2x.png'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/ios/WhiskyCatalog/Images.xcassets/SplashScreenBackground.colorset',
+  relativePath: 'ios/WhiskyCatalog/Images.xcassets/SplashScreenBackground.colorset'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/ios/WhiskyCatalog/Images.xcassets/SplashScreenBackground.colorset/Contents.json',
+  relativePath: 'ios/WhiskyCatalog/Images.xcassets/SplashScreenBackground.colorset/Contents.json'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/ios/WhiskyCatalog/Supporting',
+  relativePath: 'ios/WhiskyCatalog/Supporting'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/ios/WhiskyCatalog/Supporting/Expo.plist',
+  relativePath: 'ios/WhiskyCatalog/Supporting/Expo.plist'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/ios/WhiskyCatalog/Info.plist',
+  relativePath: 'ios/WhiskyCatalog/Info.plist'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/ios/WhiskyCatalog/SplashScreen.storyboard',
+  relativePath: 'ios/WhiskyCatalog/SplashScreen.storyboard'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/ios/WhiskyCatalog/AppDelegate.swift',
+  relativePath: 'ios/WhiskyCatalog/AppDelegate.swift'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/ios/WhiskyCatalog/WhiskyCatalog.entitlements',
+  relativePath: 'ios/WhiskyCatalog/WhiskyCatalog.entitlements'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/ios/Podfile.properties.json',
+  relativePath: 'ios/Podfile.properties.json'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/ios/WhiskyCatalog.xcodeproj',
+  relativePath: 'ios/WhiskyCatalog.xcodeproj'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/ios/WhiskyCatalog.xcodeproj/project.pbxproj',
+  relativePath: 'ios/WhiskyCatalog.xcodeproj/project.pbxproj'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/ios/WhiskyCatalog.xcodeproj/project.xcworkspace',
+  relativePath: 'ios/WhiskyCatalog.xcodeproj/project.xcworkspace'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/ios/WhiskyCatalog.xcodeproj/project.xcworkspace/xcshareddata',
+  relativePath: 'ios/WhiskyCatalog.xcodeproj/project.xcworkspace/xcshareddata'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/ios/WhiskyCatalog.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist',
+  relativePath: 'ios/WhiskyCatalog.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/ios/WhiskyCatalog.xcodeproj/project.xcworkspace/contents.xcworkspacedata',
+  relativePath: 'ios/WhiskyCatalog.xcodeproj/project.xcworkspace/contents.xcworkspacedata'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/ios/WhiskyCatalog.xcodeproj/xcshareddata',
+  relativePath: 'ios/WhiskyCatalog.xcodeproj/xcshareddata'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/ios/WhiskyCatalog.xcodeproj/xcshareddata/xcschemes',
+  relativePath: 'ios/WhiskyCatalog.xcodeproj/xcshareddata/xcschemes'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/ios/WhiskyCatalog.xcodeproj/xcshareddata/xcschemes/WhiskyCatalog.xcscheme',
+  relativePath: 'ios/WhiskyCatalog.xcodeproj/xcshareddata/xcschemes/WhiskyCatalog.xcscheme'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/examples',
+  relativePath: 'examples'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/examples/partner-import-mapping.sample.json',
+  relativePath: 'examples/partner-import-mapping.sample.json'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/examples/partner-import-row.sample.json',
+  relativePath: 'examples/partner-import-row.sample.json'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/tests',
+  relativePath: 'tests'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/tests/import-normalization.test.cjs',
+  relativePath: 'tests/import-normalization.test.cjs'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/tests/bottle-enrichment.test.cjs',
+  relativePath: 'tests/bottle-enrichment.test.cjs'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/.test-dist',
+  relativePath: '.test-dist'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/.easignore',
+  relativePath: '.easignore'
+}
+copying {
+  src: '/data/data/com.termux/files/home/whisky-catalog-app',
+  srcFilePath: '/data/data/com.termux/files/home/whisky-catalog-app/eas-debug.log',
+  relativePath: 'eas-debug.log'
+}
+- Uploading to EAS Build (0 / 1.8 MB)
+✔ Uploaded to EAS 2s
+Using expo-updates runtimeversion:resolve CLI for runtime version resolution
+CommandError: You're currently using the bare workflow, where runtime version policies are not supported. You must set your runtime version manually. For example, define your runtime version as "1.0.0", not {"policy": "appVersion"} in your app config. https://docs.expo.dev/eas-update/runtime-versions
+CommandError: You're currently using the bare workflow, where runtime version policies are not supported. You must set your runtime version manually. For example, define your runtime version as "1.0.0", not {"policy": "appVersion"} in your app config. https://docs.expo.dev/eas-update/runtime-versions
+    at /data/data/com.termux/files/home/whisky-catalog-app/node_modules/expo-updates/cli/build/resolveRuntimeVersion.js:91:19
+    at async withConsoleDisabledAsync (/data/data/com.termux/files/home/whisky-catalog-app/node_modules/expo-updates/cli/build/utils/withConsoleDisabledAsync.js:15:16)
+    at async resolveRuntimeVersion (/data/data/com.termux/files/home/whisky-catalog-app/node_modules/expo-updates/cli/build/resolveRuntimeVersion.js:81:32)
+
+ExpoUpdatesCLICommandFailedError: CommandError: You're currently using the bare workflow, where runtime version policies are not supported. You must set your runtime version manually. For example, define your runtime version as "1.0.0", not {"policy": "appVersion"} in your app config. https://docs.expo.dev/eas-update/runtime-versions
+CommandError: You're currently using the bare workflow, where runtime version policies are not supported. You must set your runtime version manually. For example, define your runtime version as "1.0.0", not {"policy": "appVersion"} in your app config. https://docs.expo.dev/eas-update/runtime-versions
+    at /data/data/com.termux/files/home/whisky-catalog-app/node_modules/expo-updates/cli/build/resolveRuntimeVersion.js:91:19
+    at async withConsoleDisabledAsync (/data/data/com.termux/files/home/whisky-catalog-app/node_modules/expo-updates/cli/build/utils/withConsoleDisabledAsync.js:15:16)
+    at async resolveRuntimeVersion (/data/data/com.termux/files/home/whisky-catalog-app/node_modules/expo-updates/cli/build/resolveRuntimeVersion.js:81:32)
+
+    at expoUpdatesCommandAsync (/data/data/com.termux/files/usr/lib/node_modules/eas-cli/build/utils/expoUpdatesCli.js:44:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async resolveRuntimeVersionUsingCLIAsync (/data/data/com.termux/files/usr/lib/node_modules/eas-cli/build/project/resolveRuntimeVersionAsync.js:14:46)
+    at async resolveRuntimeVersionAsync (/data/data/com.termux/files/usr/lib/node_modules/eas-cli/build/project/resolveRuntimeVersionAsync.js:42:16)
+    at async computeAndMaybeUploadFingerprintFromExpoUpdatesAsync (/data/data/com.termux/files/usr/lib/node_modules/eas-cli/build/build/build.js:475:36)
+    at async computeAndMaybeUploadRuntimeAndFingerprintMetadataAsync (/data/data/com.termux/files/usr/lib/node_modules/eas-cli/build/build/build.js:459:43)
+    at async prepareBuildRequestForPlatformAsync (/data/data/com.termux/files/usr/lib/node_modules/eas-cli/build/build/build.js:88:43)
+    at async prepareAndroidBuildAsync (/data/data/com.termux/files/usr/lib/node_modules/eas-cli/build/build/android/build.js:62:12)
+    at async startBuildAsync (/data/data/com.termux/files/usr/lib/node_modules/eas-cli/build/build/runBuildAndSubmit.js:320:33)
+    at async prepareAndStartBuildAsync (/data/data/com.termux/files/usr/lib/node_modules/eas-cli/build/build/runBuildAndSubmit.js:311:19)
+    Error: build command failed.
